@@ -35,94 +35,64 @@ Program Konversi Mata Uang Sederhana berbasis teks (*Command Line Interface* / C
 ---
 
 ## Flowchart
-
-*(Catatan: Upload file gambar flowchart ke repositori dengan nama `flowchart.png` agar gambar otomatis muncul di bawah ini)*
-
-![Flowchart Konversi Mata Uang](flowchart.png)
-
-### Penjelasan Alur Program:
-1. **Mulai & Inisialisasi:** Program dimulai dengan mengatur nilai awal variabel `lanjut = "y"`, `totalRupiah = 0`, dan `jumlahTransaksi = 0`, lalu meminta pengguna memasukkan `nama`.
-2. **Perulangan Utama (`lanjut == "y"`):** Program mengecek apakah pengguna ingin melakukan transaksi. Jika ya, program masuk ke tahap input data; jika tidak, program langsung mencetak rekap akhir dan selesai.
-3. **Validasi Input Nominal & Mata Uang:**
-   * Pengguna memasukkan nominal `rupiah`. Jika nilainya `<= 0`, program menampilkan pesan *error* dan mengulang permintaan input hingga angka valid.
-   * Pengguna memilih `mataUang` (`USD`, `JPY`, atau `EUR`). Jika pilihan tidak sesuai, program menampilkan pesan *error* dan meminta input ulang.
-4. **Percabangan Perhitungan Kurs:** Program membagi nominal `rupiah` dengan nilai kurs sesuai mata uang yang dipilih (`16000` untuk USD, `105` untuk JPY, atau `17500` untuk EUR), lalu mencetak hasil konversinya.
-5. **Pengecekan Transaksi Besar & Rekap:** Program mengecek apakah nominal `rupiah >= 10000000`. Jika benar (`true`), program menampilkan catatan wajib verifikasi KTP. Selanjutnya, program menambahkan jumlah transaksi dan total rupiah ke variabel rekap, lalu menanyakan apakah pengguna ingin mengonversi lagi (`lanjut`).
-
+![Flowchart Konversi Mata Uang](flowchart.png.png)
 ---
 
 ## Pseudocode Program
 
-```text
 Program KonversiMataUang
 kamus
     nama, mataUang, lanjut : string
     jumlahTransaksi : integer
     rupiah, hasil, totalRupiah : real
-    isTransaksiBesar, valid : boolean
+    isBesar : boolean
 
 algoritma
     lanjut <- "y"
     jumlahTransaksi <- 0
     totalRupiah <- 0
 
-    output("Masukkan Nama Anda: ")
+    output("Nama Anda: ")
     input(nama)
 
     while lanjut == "y" or lanjut == "Y" do
-        valid <- false
-        while not valid do
-            output("Masukkan nominal Rupiah (IDR): ")
-            input(rupiah)
-            if rupiah > 0 then
-                valid <- true
-            else
-                output("Error: Nominal Rupiah harus lebih dari 0.")
-            endif
-        endwhile
+        output("Nominal Rupiah: ")
+        input(rupiah)
+        output("Tujuan (USD / JPY / EUR): ")
+        input(mataUang)
 
-        valid <- false
-        while not valid do
-            output("Pilih mata uang tujuan (USD / JPY / EUR): ")
-            input(mataUang)
-            if mataUang == "USD" or mataUang == "JPY" or mataUang == "EUR" then
-                valid <- true
-            else
-                output("Error: Pilihan hanya USD, JPY, atau EUR.")
-            endif
-        endwhile
-
-        if mataUang == "USD" then
-            hasil <- rupiah / 16000
-        else if mataUang == "JPY" then
-            hasil <- rupiah / 105
+        if rupiah <= 0 then
+            output("Error: Nominal harus lebih dari 0!")
+        else if mataUang == "USD" or mataUang == "usd" then
+            hasil <- rupiah / 18392
+            output("Hasil: ", hasil, " USD")
+        else if mataUang == "JPY" or mataUang == "jpy" then
+            hasil <- rupiah / 115
+            output("Hasil: ", hasil, " JPY")
+        else if mataUang == "EUR" or mataUang == "eur" then
+            hasil <- rupiah / 20151
+            output("Hasil: ", hasil, " EUR")
         else
-            hasil <- rupiah / 17500
+            output("Error: Mata uang tidak valid!")
         endif
 
-        output("Hasil Konversi: ", hasil, " ", mataUang)
+        if rupiah > 0 and (mataUang == "USD" or mataUang == "usd" or mataUang == "JPY" or mataUang == "jpy" or mataUang == "EUR" or mataUang == "eur") then
+            jumlahTransaksi <- jumlahTransaksi + 1
+            totalRupiah <- totalRupiah + rupiah
 
-        if rupiah >= 10000000 then
-            isTransaksiBesar <- true
-        else
-            isTransaksiBesar <- false
+            isBesar <- rupiah >= 10000000
+            if isBesar then
+                output("Info: Transaksi besar (>= 10 juta), wajib KTP.")
+            endif
         endif
 
-        if isTransaksiBesar then
-            output("Info: Transaksi >= Rp10.000.000 (Wajib verifikasi identitas).")
-        endif
-
-        jumlahTransaksi <- jumlahTransaksi + 1
-        totalRupiah <- totalRupiah + rupiah
-
-        output("Konversi lagi? (y/n): ")
+        output("Lagi? (y/n): ")
         input(lanjut)
     endwhile
 
-    output("Terima kasih, ", nama)
-    output("Total Transaksi: ", jumlahTransaksi)
-    output("Total Rupiah Dikonversi: ", totalRupiah)
+    output("Rekap ", nama, ": ", jumlahTransaksi, " transaksi | Total: Rp", totalRupiah)
 endprogram
+
 ```
 
 ---
