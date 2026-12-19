@@ -1,20 +1,20 @@
-# Aplikasi Konversi Mata Uang Sederhana
+# Program Konversi Mata Uang Sederhana
 
 Tugas Proyek Mata Kuliah Berpikir Komputasional dan Pengenalan Pemrograman  
 Prodi S1 Teknologi Informasi 
 
-## Deskripsi Program
-Aplikasi Konversi Mata Uang Sederhana dibuat menggunakan antarmuka berbasis teks (*Command Line Interface* / CLI) dengan Bahasa Go tanpa menggunakan library tambahan di luar `fmt`. Program ini menghitung konversi nilai tukar mata uang Rupiah (IDR) ke tiga mata uang asing (**USD**, **JPY**, dan **EUR**) serta merekap total transaksi pengguna dalam satu sesi.
+## Deskripsi 
+Program Konversi Mata Uang Sederhana berbasis teks (*Command Line Interface* / CLI). Menggunakan Bahasa Pemrograman Golang(GO). Program Ini Menghitung Konversi Nilai Tukar Mata Uang Rupiah (**IDR**) Ke Tiga Mata Uang (**USD**, **JPY**, **EUR**) Serta Merekap Total Transaksi Pengguna.
 
 ## Nama Anggota
 - Muhammad Abdul Ghofar - 110022600096
 - Fardhan Aufa - 
 
 **Fitur & Penanganan Error:**
-1. **Validasi Nominal Rupiah:** Memastikan nominal yang diinput bernilai lebih dari nol (`rupiah > 0`). Jika `0` atau negatif, program menampilkan pesan *error* dan meminta input ulang.
-2. **Validasi Kode Mata Uang:** Memastikan pilihan tujuan hanya `USD`, `JPY`, atau `EUR` (mendukung huruf besar maupun huruf kecil).
-3. **Deteksi Transaksi Nominal Besar:** Menggunakan tipe data `bool` untuk mendeteksi transaksi `>= Rp10.000.000` dan menampilkan catatan wajib verifikasi identitas (KTP).
-4. **Perulangan & Rekapitulasi:** Mendukung transaksi berulang dan menampilkan ringkasan jumlah transaksi serta total Rupiah di akhir sesi.
+1. **Validasi Nominal:** Menolak input Rupiah `<= 0` dan menampilkan pesan *error*.
+2. **Validasi Mata Uang:** Hanya menerima pilihan `USD`, `JPY`, atau `EUR` (huruf besar maupun kecil).
+3. **Cek Transaksi Besar (boolean):** Menampilkan peringatan verifikasi KTP jika nominal `>= Rp10.000.000`.
+4. **Perulangan & Rekap:** Mendukung transaksi berulang dan menampilkan total transaksi di akhir sesi.
 
 ---
 
@@ -34,7 +34,7 @@ Aplikasi Konversi Mata Uang Sederhana dibuat menggunakan antarmuka berbasis teks
 
 ---
 
-## Flowchart & Penjelasan Alur
+## Flowchart
 
 *(Catatan: Upload file gambar flowchart ke repositori dengan nama `flowchart.png` agar gambar otomatis muncul di bawah ini)*
 
