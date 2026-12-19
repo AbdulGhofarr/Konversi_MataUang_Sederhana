@@ -8,7 +8,7 @@ Program Konversi Mata Uang Sederhana berbasis teks (*Command Line Interface* / C
 
 ## Nama Anggota
 - Muhammad Abdul Ghofar - 110022600096
-- Fardhan Aufa - 
+- Fardhan Aufa - 110022600123
 
 **Fitur & Penanganan Error:**
 1. **Validasi Nominal:** Menolak input Rupiah `<= 0` dan menampilkan pesan *error*.
@@ -39,7 +39,7 @@ Program Konversi Mata Uang Sederhana berbasis teks (*Command Line Interface* / C
 ---
 
 ## Pseudocode Program
-
+```text
 Program KonversiMataUang
 kamus
     nama, mataUang, lanjut : string
@@ -101,7 +101,7 @@ endprogram
 **1. Clone Repository**
 
 ```bash
-git clone https://github.com
+git https://github.com/AbdulGhofarr/Konversi_MataUang_Sederhana.git
 ```
 
 **2. Masuk ke Folder Project**
