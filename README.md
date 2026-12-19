@@ -113,7 +113,7 @@ cd Konversi_MataUang_Sederhana
 **3. Jalankan Program**
 
 ```bash
-go run "Tugas Proyek Sederhana.go"
+go run Tugas Proyek Sederhana.go
 ```
 
 
