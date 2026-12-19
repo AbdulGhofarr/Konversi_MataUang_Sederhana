@@ -1,14 +1,11 @@
-# Keuangan Mahasiswa (CLI)
-
+# Konversi Mata Uang Sederhana
 Aplikasi pencatat keuangan harian sederhana berbasis konsol (*Command Line Interface*) yang dibuat menggunakan bahasa pemrograman **Go (Golang)**. Program ini membantu mahasiswa mencatat pemasukan, pengeluaran, serta memantau sisa saldo secara langsung.
 
-## ✨ Fitur Utama
-* **Tambah Pemasukan:** Mencatat uang masuk dan menambahkannya ke total saldo (dilengkapi validasi agar nominal harus lebih dari 0).
-* **Tambah Pengeluaran:** Mencatat uang keluar dan mengurangi saldo (dilengkapi pengecekan agar pengeluaran tidak melebihi saldo yang tersedia).
-* **Lihat Saldo:** Menampilkan total sisa saldo terkini dalam format Rupiah (`Rp`).
-* **Menu Interaktif:** Navigasi berbasis angka (`1–4`) yang berjalan berulang kali hingga pengguna memilih keluar.
-
-## 🛠️ Teknologi yang Digunakan
+## Anggota
+- Muhammad Abdul Ghofar - 110022600096
+- Fardhan Aufa - 
+- 
+## Deskripsi
 * [Go (Golang)](https://go.dev) — Menggunakan *standard library* `fmt`.
 
 ## 🚀 Cara Menjalankan Program
