@@ -1,10 +1,14 @@
-# Aplikasi Konversi Mata Uang Sederhana (IDR ke Mata Uang Asing)
+# Aplikasi Konversi Mata Uang Sederhana
 
-Tugas Proyek Mata Kuliah **Berpikir Komputasional dan Pengenalan Pemrograman**  
-Prodi S1 Teknologi Informasi — TA 2026/2027 Semester Ganjil
+Tugas Proyek Mata Kuliah Berpikir Komputasional dan Pengenalan Pemrograman  
+Prodi S1 Teknologi Informasi 
 
 ## Deskripsi Program
-Aplikasi Konversi Mata Uang Sederhana dibuat menggunakan antarmuka berbasis teks (*Command Line Interface* / CLI) dengan **Bahasa Go** tanpa menggunakan *library* tambahan di luar `fmt`. Program ini menghitung konversi nilai tukar mata uang Rupiah (IDR) ke tiga mata uang asing (**USD**, **JPY**, dan **EUR**) serta merekap total transaksi pengguna dalam satu sesi.
+Aplikasi Konversi Mata Uang Sederhana dibuat menggunakan antarmuka berbasis teks (*Command Line Interface* / CLI) dengan Bahasa Go tanpa menggunakan library tambahan di luar `fmt`. Program ini menghitung konversi nilai tukar mata uang Rupiah (IDR) ke tiga mata uang asing (**USD**, **JPY**, dan **EUR**) serta merekap total transaksi pengguna dalam satu sesi.
+
+## Nama Anggota
+- Muhammad Abdul Ghofar - 110022600096
+- Fardhan Aufa - 
 
 **Fitur & Penanganan Error:**
 1. **Validasi Nominal Rupiah:** Memastikan nominal yang diinput bernilai lebih dari nol (`rupiah > 0`). Jika `0` atau negatif, program menampilkan pesan *error* dan meminta input ulang.
