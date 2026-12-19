@@ -98,10 +98,24 @@ endprogram
 ---
 
 ## Cara Menjalankan Program
-1. Pastikan **Go** sudah terinstal di komputer.
-2. Buka terminal di folder repositori ini.
-3. Jalankan perintah berikut:
+## Cara Menjalankan
+
+1. **Clone Repository**
+
    ```bash
-   go run konversi_uang.go
+   git clone https://github.com
    ```
+
+2. **Masuk ke Folder Project**
+
+   ```bash
+   cd Konversi_MataUang_Sederhana
+   ```
+
+3. **Jalankan Program**
+
+   ```bash
+   go run "Tugas Proyek Sederhana.go"
+   ```
+
 
