@@ -10,7 +10,7 @@ Program Konversi Mata Uang Sederhana berbasis teks (*Command Line Interface* / C
 - Muhammad Abdul Ghofar - 110022600096
 - Fardhan Aufa - 110022600123
 
-**Fitur & Penanganan Error:**
+## Fitur & Penanganan Error:
 1. **Validasi Nominal:** Menolak input Rupiah `<= 0` dan menampilkan pesan *error*.
 2. **Validasi Mata Uang:** Hanya menerima pilihan `USD`, `JPY`, atau `EUR` (huruf besar maupun kecil).
 3. **Cek Transaksi Besar (boolean):** Menampilkan peringatan verifikasi KTP jika nominal `>= Rp10.000.000`.
@@ -18,8 +18,7 @@ Program Konversi Mata Uang Sederhana berbasis teks (*Command Line Interface* / C
 
 ---
 
-## Atribut / Data (Kamus Variabel)
-
+## Kamus Data
 | Nama Variabel | Tipe Data | Keterangan / Fungsi dalam Program |
 | :--- | :--- | :--- |
 | `nama` | `string` | Menyimpan nama pengguna yang melakukan transaksi. |
@@ -29,14 +28,20 @@ Program Konversi Mata Uang Sederhana berbasis teks (*Command Line Interface* / C
 | `rupiah` | `float64` | Menyimpan nominal uang Rupiah (IDR) yang diinputkan pengguna. |
 | `hasil` | `float64` | Menyimpan hasil perhitungan konversi ke mata uang asing tujuan. |
 | `totalRupiah` | `float64` | Menyimpan akumulasi total nominal Rupiah dari seluruh transaksi. |
-| `isTransaksiBesar` | `bool` | Menandai status transaksi bernilai besar (`true` jika `rupiah >= 10000000`). |
-| `valid` | `bool` | Menandai status keabsahan input pengguna pada perulangan validasi *error*. |
+| `isBesar` | `bool` | Menandai status transaksi bernilai besar (`true` jika `rupiah >= 10000000`). |
 
 ---
 
 ## Flowchart
 ![Flowchart Konversi Mata Uang](flowchart.png.png)
 ---
+
+### Penjelasan Alur Flowchart
+
+1. **Input & Validasi:** Pengguna memasukkan nama, nominal Rupiah (`> 0`), dan kode mata uang (`USD`/`JPY`/`EUR`); jika tidak sesuai, muncul pesan *error*.
+2. **Hitung & Cek Batas:** Nominal valid dibagi sesuai kurs (`18392`, `115`, atau `20151`)
+     dan dicek jika mencapai `>= Rp10.000.000` Wajib Melampirkan KTP
+4. **Perulangan & Rekap:** Transaksi diulang jika pengguna memilih `y`, lalu total transaksi dicetak saat program selesai.
 
 ## Pseudocode Program
 ```text
