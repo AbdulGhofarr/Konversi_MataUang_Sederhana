@@ -1,7 +1,7 @@
 # Program Konversi Mata Uang Sederhana
 
 Tugas Proyek Mata Kuliah Berpikir Komputasional dan Pengenalan Pemrograman  
-Prodi S1 Teknologi Informasi 
+Prodi S1 Teknologi Informasi.
 
 ## Deskripsi 
 Program Konversi Mata Uang Sederhana berbasis teks (*Command Line Interface* / CLI). Menggunakan Bahasa Pemrograman Golang(GO). Program Ini Menghitung Konversi Nilai Tukar Mata Uang Rupiah (**IDR**) Ke Tiga Mata Uang (**USD**, **JPY**, **EUR**) Serta Merekap Total Transaksi Pengguna.
