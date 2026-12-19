@@ -96,26 +96,24 @@ endprogram
 ```
 
 ---
-
 ## Cara Menjalankan Program
-## Cara Menjalankan
 
-1. **Clone Repository**
+**1. Clone Repository**
 
-   ```bash
-   git clone https://github.com
-   ```
+```bash
+git clone https://github.com
+```
 
-2. **Masuk ke Folder Project**
+**2. Masuk ke Folder Project**
 
-   ```bash
-   cd Konversi_MataUang_Sederhana
-   ```
+```bash
+cd Konversi_MataUang_Sederhana
+```
 
-3. **Jalankan Program**
+**3. Jalankan Program**
 
-   ```bash
-   go run "Tugas Proyek Sederhana.go"
-   ```
+```bash
+go run "Tugas Proyek Sederhana.go"
+```
 
 
