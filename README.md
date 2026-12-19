@@ -8,7 +8,7 @@ Program Konversi Mata Uang Sederhana berbasis teks (*Command Line Interface* / C
 
 ## Nama Anggota
 - Muhammad Abdul Ghofar - 110022600096
-- Fardhan Aufa - 110022600123
+- Fardhan Aufa Dzahab - 110022600123
 
 ## Fitur & Penanganan Error:
 1. **Validasi Nominal:** Menolak input Rupiah `<= 0` dan menampilkan pesan *error*.
